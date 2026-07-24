@@ -22,7 +22,7 @@ A modern Glassmorphism Scientific Calculator built using React + Vite.
 
 ## Live Demo
 
-https://YOUR-WEBSITE.vercel.app
+https://glass-scientific-calculator-e3p1.vercel.app/
 
 ## Screenshots
 
