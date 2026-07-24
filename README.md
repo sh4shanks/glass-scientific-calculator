@@ -154,7 +154,7 @@ npm run build
 
 ## 🌍 Live Website
 
-🔗 **YOUR_VERCEL_LINK**
+🔗 **https://glass-scientific-calculator-e3p1.vercel.app/**
 
 ---
 
